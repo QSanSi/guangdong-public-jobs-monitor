@@ -1,20 +1,24 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-17T13:51:11+08:00（Asia/Shanghai）
-- 自动检查：成功 41，失败 11，人工入口 3
-- A 级来源成功率：15/16
-- 本次新增：4
+- 核验时间：2026-12-18T13:21:55+08:00（Asia/Shanghai）
+- 自动检查：成功 39，失败 13，人工入口 3
+- A 级来源成功率：14/16
+- 本次新增：6
 
 ## 新发现
-- [广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告](https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995086.html) — 广东省 / 事业编 / 2026-01-27
-- [天河区城市管理第一保洁所关于公开招聘环卫保洁工作人员的公告](http://www.thnet.gov.cn/thdt/tzgg/rsxx/rszp/content/post_11157485.html) — 广州市天河区 / 待核实 / 2026-12-17
-- [广州市黄埔区政务服务和数据管理局拟聘人员公示](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11156908.html) — 广州市黄埔区 / 待核实 / 2026-12-17
-- [江门市五邑中医院2026年公开招聘高层次人才公告](http://www.jiangmen.gov.cn/bmpd/jmsrlzyhshbzj/sylm/rsks/syks/content/post_3603798.html) — 江门市 / 待核实 / 2026-12-17
+- [广州市教育局直属事业单位2026年第一次公开招聘教师第八批拟聘用人员公示](https://jyj.gz.gov.cn/gk/zfxxgkml/qt/gs/rsgz/content/post_11158893.html) — 广州市 / 事业编 / 2026-12-17
+- [2025年下半年广州市教育系统校园招聘“优才计划”第七批拟聘用人员公示](https://jyj.gz.gov.cn/gk/zfxxgkml/qt/gs/rsgz/content/post_11158884.html) — 广州市 / 待核实 / 2026-12-17
+- [嘉禾街关于2026年公开招聘社区专职工作人员总成绩排名及进入体检环节名单公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11158502.html) — 广州市白云区 / 编外 / 2026-12-17
+- [南沙区2026年榄核镇社区专职工作人员拟聘用人员名单公示](http://www.gzns.gov.cn/zwgk/zdlyxxgk/jycy/zpxx/content/post_11159034.html) — 广州市南沙区 / 编外 / 2026-12-17
+- [广州市增城区事业单位公开招聘2027年应届毕业生面试及体检通知](http://www.zc.gov.cn/gk/rsgz/dwzp/content/post_11159744.html) — 广州市增城区 / 事业编 / 2026-12-18
+- [汕头市卫生健康局属下汕头市人民医院2026年上半年公开招聘工作人员拟聘用人员（第一批）公示](https://www.shantou.gov.cn/stsrlzyhshbzj/ztzl/sydwrsgl/zpxx/content/post_2593067.html) — 汕头市 / 待核实 / 2026-12-17
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
+- 广东省人社厅事业单位招聘公告：The read operation timed out
 - 广东人才网：<urlopen error timed out>
-- 深圳市人社局公职人员招考：<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+- 广东省国资委：The read operation timed out
+- 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
 - 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
