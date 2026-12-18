@@ -1,28 +1,27 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-18T13:21:55+08:00（Asia/Shanghai）
-- 自动检查：成功 39，失败 13，人工入口 3
-- A 级来源成功率：14/16
+- 核验时间：2026-12-19T00:15:00+08:00（Asia/Shanghai）
+- 自动检查：成功 40，失败 12，人工入口 3
+- A 级来源成功率：15/16
 - 本次新增：6
 
 ## 新发现
-- [广州市教育局直属事业单位2026年第一次公开招聘教师第八批拟聘用人员公示](https://jyj.gz.gov.cn/gk/zfxxgkml/qt/gs/rsgz/content/post_11158893.html) — 广州市 / 事业编 / 2026-12-17
-- [2025年下半年广州市教育系统校园招聘“优才计划”第七批拟聘用人员公示](https://jyj.gz.gov.cn/gk/zfxxgkml/qt/gs/rsgz/content/post_11158884.html) — 广州市 / 待核实 / 2026-12-17
-- [嘉禾街关于2026年公开招聘社区专职工作人员总成绩排名及进入体检环节名单公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11158502.html) — 广州市白云区 / 编外 / 2026-12-17
-- [南沙区2026年榄核镇社区专职工作人员拟聘用人员名单公示](http://www.gzns.gov.cn/zwgk/zdlyxxgk/jycy/zpxx/content/post_11159034.html) — 广州市南沙区 / 编外 / 2026-12-17
-- [广州市增城区事业单位公开招聘2027年应届毕业生面试及体检通知](http://www.zc.gov.cn/gk/rsgz/dwzp/content/post_11159744.html) — 广州市增城区 / 事业编 / 2026-12-18
-- [汕头市卫生健康局属下汕头市人民医院2026年上半年公开招聘工作人员拟聘用人员（第一批）公示](https://www.shantou.gov.cn/stsrlzyhshbzj/ztzl/sydwrsgl/zpxx/content/post_2593067.html) — 汕头市 / 待核实 / 2026-12-17
+- [广东省气象部门2027年公开招聘事业单位工作人员公告](https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995523.html) — 广东省 / 事业编 / 2026-01-27
+- [2025年下半年广州市教育系统校园招聘“优才计划”第七批拟聘用人员公示](https://jyj.gz.gov.cn/yw/wsgs/content/post_11158886.html) — 广州市 / 待核实 / 2019-10-18
+- [广州市教育局直属事业单位2026年第一次公开招聘教师第八批拟聘用人员公示](https://jyj.gz.gov.cn/yw/wsgs/content/post_11158894.html) — 广州市 / 事业编 / 2026-12-18
+- [华乐街2026年公开招聘辅助人员公告 2026-12-18](http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_11160506.html) — 广州市越秀区 / 编外 / 2026-12-18
+- [广州市黄埔区人民政府萝岗街道办事处公开招聘政府聘员的公告](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11161273.html) — 广州市黄埔区 / 待核实 / 2026-12-18
+- [大沙街道公开招聘治安联防队员考试综合成绩进入体检人员名单的公告](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11160342.html) — 广州市黄埔区 / 待核实 / 2026-12-18
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
-- 广东省人社厅事业单位招聘公告：The read operation timed out
 - 广东人才网：<urlopen error timed out>
-- 广东省国资委：The read operation timed out
-- 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
+- 深圳市人社局公职人员招考：<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
-- 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
+- 惠州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
+- 中山市人社局事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
 - 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
