@@ -1,13 +1,12 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-19T23:28:16+08:00（Asia/Shanghai）
+- 核验时间：2026-12-20T12:58:32+08:00（Asia/Shanghai）
 - 自动检查：成功 38，失败 14，人工入口 3
 - A 级来源成功率：13/16
-- 本次新增：0
+- 本次新增：1
 
 ## 新发现
-
-本次未发现新的候选公告链接。此结论只表示成功访问来源的页面未出现新链接；失败来源需人工补查。
+- [湛江市技师学院2026年第二批公开招聘高层次人才笔试成绩及入围资格复审人员名单公告](https://www.zhanjiang.gov.cn/zjsfw/bmdh/rsj/zwgk/tzgg/content/post_2259692.html) — 湛江市 / 待核实 / 2026-12-20
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
@@ -15,7 +14,7 @@
 - 广东人事考试网：<urlopen error [Errno 101] Network is unreachable>
 - 广东人才网：<urlopen error timed out>
 - 广东省国资委：<urlopen error [Errno 101] Network is unreachable>
-- 深圳市人社局公职人员招考：<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+- 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
 - 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
