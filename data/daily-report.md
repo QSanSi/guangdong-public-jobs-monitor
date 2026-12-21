@@ -1,22 +1,25 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-20T23:41:30+08:00（Asia/Shanghai）
-- 自动检查：成功 37，失败 15，人工入口 3
-- A 级来源成功率：12/16
-- 本次新增：0
+- 核验时间：2026-12-21T13:39:12+08:00（Asia/Shanghai）
+- 自动检查：成功 38，失败 14，人工入口 3
+- A 级来源成功率：13/16
+- 本次新增：6
 
 ## 新发现
-
-本次未发现新的候选公告链接。此结论只表示成功访问来源的页面未出现新链接；失败来源需人工补查。
+- [国家外汇管理局直属事业单位2027年度应届生公开招聘公告（第二批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261218_603823.html) — 全国/广东 / 事业编 / 2026-12-21
+- [全国社会保障基金理事会2026年公开招聘工作人员公告](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261218_603820.html) — 全国/广东 / 待核实 / 2026-12-21
+- [广州市人力资源和社会保障局关于2025年度广州市应用型高端人才高级职称评审面试答辩延期的通知](https://rsj.gz.gov.cn/zwdt/tzgg/content/post_11162041.html) — 广州市 / 待核实 / 2026-12-18
+- [广州市白云区人民政府棠景街道办事处2026年基层公共就业创业服务岗位招聘面试成绩及进入体检、考察环节人员名单公告](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11162488.html) — 广州市白云区 / 待核实 / 2026-12-21
+- [广州市白云区人民政府京溪街道办事处2026年第二次公开招聘合同制聘员第一次补录公告](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11162469.html) — 广州市白云区 / 编外 / 2026-12-21
+- [广州市黄埔区教育局2026年下半年公开招聘事业编制教职员公告](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11161870.html) — 广州市黄埔区 / 事业编 / 2026-12-21
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
-- 中国公共招聘网事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
 - 广东省人社厅事业单位招聘公告：<urlopen error [Errno 101] Network is unreachable>
 - 广东人事考试网：<urlopen error [Errno 101] Network is unreachable>
 - 广东人才网：<urlopen error timed out>
 - 广东省国资委：<urlopen error [Errno 101] Network is unreachable>
-- 深圳市人社局公职人员招考：<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+- 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
 - 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
