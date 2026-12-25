@@ -1,15 +1,12 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-25T13:58:54+08:00（Asia/Shanghai）
-- 自动检查：成功 41，失败 11，人工入口 3
+- 核验时间：2026-12-26T01:14:57+08:00（Asia/Shanghai）
+- 自动检查：成功 40，失败 12，人工入口 3
 - A 级来源成功率：15/16
-- 本次新增：4
+- 本次新增：1
 
 ## 新发现
-- [广东省2027年度选调生计算机化考试模拟作答系统](http://182.254.215.115/) — 广东省 / 选调生 / 日期待核验
-- [广东省2027年度选调优秀大学毕业生笔试考生身份核验报到温馨提示](https://rsks.gd.gov.cn/zwgk/gzdt/content/post_5009665.html) — 广东省 / 选调生 / 2026-12-25
-- [广东省2027年度选调优秀大学毕业生...](https://rsks.gd.gov.cn/wsbs/gwyks/2026/2027xds/content/post_5009664.html) — 广东省 / 选调生 / 2026-12-25
-- [大沙街道公开招聘治安联防队员拟聘人员的公示](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11171330.html) — 广州市黄埔区 / 待核实 / 2026-12-25
+- [广州市白云区人民政府京溪街道办事处2026年第二次公开招聘合同制聘员第一次拟补录用人员公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11171900.html) — 广州市白云区 / 编外 / 2026-12-25
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
@@ -17,8 +14,9 @@
 - 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
-- 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
+- 惠州市人社局通知公告：<urlopen error [Errno -3] Temporary failure in name resolution>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
+- 中山市人社局事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
 - 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
