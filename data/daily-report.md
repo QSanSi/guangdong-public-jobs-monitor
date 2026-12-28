@@ -1,13 +1,15 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-28T00:58:11+08:00（Asia/Shanghai）
-- 自动检查：成功 40，失败 12，人工入口 3
+- 核验时间：2026-12-28T14:30:09+08:00（Asia/Shanghai）
+- 自动检查：成功 43，失败 9，人工入口 3
 - A 级来源成功率：15/16
-- 本次新增：0
+- 本次新增：4
 
 ## 新发现
-
-本次未发现新的候选公告链接。此结论只表示成功访问来源的页面未出现新链接；失败来源需人工补查。
+- [水利部派驻流域管理机构（长江水利委员会）所属事业单位2027年度公开招聘工作人员公告（第二批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604495.html) — 全国/广东 / 事业编 / 2026-12-28
+- [水利部派驻流域管理机构（黄河水利委员会）所属事业单位2027年公开招聘工作人员公告（第一批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604493.html) — 全国/广东 / 事业编 / 2026-12-28
+- [中国地质调查局局属单位2027年度公开招聘工作人员公告（第一批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html) — 全国/广东 / 待核实 / 2026-12-28
+- [海珠区新港街道2026年雇员招聘面试公告](https://www.haizhu.gov.cn/hzdt/tzgg/zpxx/content/post_11174036.html) — 广州市海珠区 / 编外 / 2026-12-28
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
@@ -15,10 +17,7 @@
 - 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
-- 惠州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
-- 中山市人社局事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
-- 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
 - 揭阳市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
